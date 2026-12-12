@@ -67,36 +67,37 @@ export type UpcomingClass = {
 export const upcomingClasses: UpcomingClass[] = [
   // Pacific Standard Time now, so 11:00 AM is 19:00 UTC.
   {
-    date: "Saturday, November 28",
+    date: "Saturday, December 12",
     name: "Mat Pilates",
     time: "11:00-11:45 AM",
     location: "Neaumix Fit · Lake Forest",
-    href: "https://www.wellnessliving.com/explore/locations/open-gym/us-ca-lake_forest/neaumixfit-lake_forest/schedule/classes/mat-pilates-436632807869/book/?dt=2026-11-28+19%3A00%3A00&kClass=19025071",
+    href: "https://www.wellnessliving.com/explore/locations/open-gym/us-ca-lake_forest/neaumixfit-lake_forest/schedule/classes/mat-pilates-436632807869/book/?dt=2026-12-12+19%3A00%3A00&kClass=19025071",
   },
   {
-    date: "Sunday, November 29",
+    date: "Sunday, December 13",
     name: "Mat Pilates",
     time: "7:30-8:15 AM",
     location: "Neaumix Fit · Lake Forest",
-    href: "https://www.wellnessliving.com/explore/locations/open-gym/us-ca-lake_forest/neaumixfit-lake_forest/schedule/classes/mat-pilates-436632807869/book/?dt=2026-11-29+15%3A30%3A00&kClass=17697614",
+    href: "https://www.wellnessliving.com/explore/locations/open-gym/us-ca-lake_forest/neaumixfit-lake_forest/schedule/classes/mat-pilates-436632807869/book/?dt=2026-12-13+15%3A30%3A00&kClass=17697614",
   },
   {
-    date: "Saturday, December 5",
+    date: "Saturday, December 19",
     name: "Mat Pilates",
     time: "11:00-11:45 AM",
     location: "Neaumix Fit · Lake Forest",
-    href: "https://www.wellnessliving.com/explore/locations/open-gym/us-ca-lake_forest/neaumixfit-lake_forest/schedule/classes/mat-pilates-436632807869/book/?dt=2026-12-05+19%3A00%3A00&kClass=19025071",
+    href: "https://www.wellnessliving.com/explore/locations/open-gym/us-ca-lake_forest/neaumixfit-lake_forest/schedule/classes/mat-pilates-436632807869/book/?dt=2026-12-19+19%3A00%3A00&kClass=19025071",
   },
   {
-    date: "Sunday, December 6",
+    date: "Sunday, December 20",
     name: "Mat Pilates",
     time: "7:30-8:15 AM",
     location: "Neaumix Fit · Lake Forest",
-    href: "https://www.wellnessliving.com/explore/locations/open-gym/us-ca-lake_forest/neaumixfit-lake_forest/schedule/classes/mat-pilates-436632807869/book/?dt=2026-12-06+15%3A30%3A00&kClass=17697614",
+    href: "https://www.wellnessliving.com/explore/locations/open-gym/us-ca-lake_forest/neaumixfit-lake_forest/schedule/classes/mat-pilates-436632807869/book/?dt=2026-12-20+15%3A30%3A00&kClass=17697614",
   },
-  // Verified Nov 22: no weekday Cecily classes anywhere from Nov 23 through
-  // Dec 6 - every day, every page, Thanksgiving and Black Friday included.
-  // Her only rows in the window are the weekend mat classes above.
+  // Verified Dec 12: no weekday Cecily classes from Dec 14 through Dec 25,
+  // every page checked (no classes at all on Christmas Day). Sat Dec 26 and
+  // Sun Dec 27 show her usual mat slots but booking has not opened yet
+  // (CLOSED, no kClass), so they are left off until the next run.
 ];
 
 // One-off events Cecily teaches that are not part of either standing schedule -
